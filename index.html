@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="styles.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <div class="container">
+  <!-- Left Todo List -->
+  <div id="left" class="todo-app">
+    <h1>Todo List</h1>
+    <div class="row list" draggable="true">
+      <input type="text" id="input-box" placeholder="Add a new task...">
+      <button id="addBtn">Add</button>
+    </div>
+    <ul id="list-container"></ul>
+  </div>
+
+  <!-- Right Dynamic List -->
+  <div id="right" class="todo-app  add-btn list" draggable="true">
+    <button id="addNewTask"  >
+      <i class="fa-solid fa-plus" style="color: #ffffff;"></i>
+      Add New Task
+    </button>
+    <ul id="todo-list"></ul>
+  </div>
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>

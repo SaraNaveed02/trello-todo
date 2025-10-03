@@ -1,0 +1,163 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+/* Background & Layout */
+body {
+  background: url("todos.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Todo App Box */
+.todo-app {
+  width: fit-content;
+  background: #fff;
+  padding: 30px 25px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.todo-app h1 {
+  color: #002765;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Input Row */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edeef0;
+  border-radius: 30px;
+  padding-left: 15px;
+  margin-bottom: 25px;
+}
+
+.row input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.row button {
+  border: none;
+  outline: none;
+  padding: 12px 25px;
+  background: #ff5945;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.row button:hover {
+  background: #e04b3a;
+}
+
+/* Todo List Items */
+ul li {
+  list-style: none;
+  font-size: 16px;
+  padding: 12px 8px 12px 45px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* Checkbox Icon */
+ul li::before {
+  content: "";
+  position: absolute;
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+  background-image: url("unchecked.png");
+  background-size: cover;
+  background-position: center;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+}
+
+/* Checked Style */
+ul li.checked {
+  color: #777;
+  text-decoration: line-through;
+}
+
+ul li.checked::before {
+  background-image: url("checked.png");
+}
+
+/* Delete Button */
+ul li span {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  font-size: 20px;
+  color: #555;
+  line-height: 35px;
+  text-align: center;
+  border-radius: 50%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+ul li span:hover {
+  background: #f3f3f3;
+}
+.add-btn {
+  height: fit-content;
+}
+.add-btn button {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 15px;
+  border-radius: 30px;
+  background-color: #e04b3a;
+  color: #fff;
+  border: none;
+  text-transform: capitalize;
+}
+.list {
+  list-style: none;
+  font-size: 16px;
+  padding: 12px 8px 12px 45px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  border-bottom: 1px solid #f0f0f0;
+  margin-top: 10px;
+  border: none;
+  background-color: #e9e6e6;
+  border-radius: 20px;
+}
+#newinput-box {
+  border: none;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 10px;
+}
